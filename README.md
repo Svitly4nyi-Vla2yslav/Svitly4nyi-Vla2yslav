@@ -2,75 +2,92 @@
 
 <img src="./image/android-icon.svg" width="100"/>
 
-<h1>
-Hey there, I'm Vladyslav!
-<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="30px" alt="GIF">
-</h1>
+<h1>Hi, I'm Vladyslav Svitlychnyi</h1>
 
 <p>
-A passionate Full Stack Developer and language enthusiast striving to make an impact through code and creativity.
+Junior Full-Stack Developer focused on React, TypeScript and practical business web applications.
+</p>
+
+<p>
+Based in Hildesheim, Germany · German B2 · Ukrainian native
 </p>
 
 </div>
 
 ---
 
-### 🙋‍♂️ About Me
-- 🔗 Check out my **[Website](https://vs-web-studio.de/)** for more about me and my projects.
-- 🌍 I speak **Ukrainian (native)** and **German (B2)**.  
-- 🧠 Currently improving my skills in **TypeScript, React, and Next.js**.
-- 🌟 Open to **collaboration** and **freelance opportunities**.  
+## About me
+
+- I build responsive websites and web applications with a strong focus on usability, performance and real business needs.
+- I completed professional Full-Stack development training and continue developing production-oriented projects.
+- I work mainly with React, TypeScript, JavaScript, Node.js, Firebase and modern frontend tooling.
+- I am currently preparing **VS Web Studio**, a pre-launch web-development business project planned to start on **01.01.2027**.
+- I am open to **Junior Frontend / Full-Stack Developer roles**, collaboration and suitable freelance projects.
+
+## Core stack
+
+**Frontend:** HTML5, CSS/SASS, JavaScript, TypeScript, React, React Router, Redux Toolkit, Styled Components, Material UI, Bootstrap, Vite  
+**Backend:** Node.js, Express, MongoDB/Mongoose, Firebase, REST APIs, JWT  
+**Tools:** Git/GitHub, Postman, Netlify, Firebase, basic Docker and Jest
 
 ---
 
-### 💻 Tech Stacks & Tools
+## Featured projects
 
-<div>
-<img src="./image/html-5.svg" title="HTML5" alt="HTML5" width="40" height="40"/>&nbsp;
-<img src="./image/css-3.svg" title="CSS3" alt="CSS3" width="40" height="40"/>&nbsp;
-<img src="./image/javascript.svg" title="JavaScript" alt="JavaScript" width="40" height="40"/>&nbsp;
-<img src="./image/react.svg" title="React" alt="React" width="40" height="40"/>&nbsp;
-<img src="./image/typescript-icon.svg" title="TypeScript" alt="TypeScript" width="40" height="40"/>&nbsp;
-<img src="./image/nodejs.svg" title="Node.js" alt="Node.js" width="40" height="40"/>&nbsp;
-<img src="./image/mongodb.svg" title="MongoDB" alt="MongoDB" width="60" height="50"/>&nbsp;
-<img src="./image/redux.svg" title="Redux" alt="Redux" width="40" height="40"/>&nbsp;
-<img src="./image/bootstrap.svg" title="Bootstrap" alt="Bootstrap" width="40" height="40"/>&nbsp;
-<img src="./image/vitejs.svg" title="Vite.js" alt="Vite.js" width="40" height="40"/>&nbsp;
-<img src="./image/netlify.svg" title="Netlify" alt="Netlify" width="40" height="40"/>&nbsp;
-<img src="./image/postman.svg" title="Postman" alt="Postman" width="60" height="60"/>&nbsp;
-</div>
+### VS Web Studio
+Production-oriented React/TypeScript business website and service platform with multilingual UX, SEO, lead generation, pricing, contact flows, Firebase integrations and ongoing deployment/UX improvements.
 
----
+- Live: https://vs-web-studio.de/
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/VS-Studio
 
-### 🌱 Currently Learning
-- Advanced **Next.js** features.
-- **Tailwind CSS** for responsive and scalable UI design.
-- Enhancing backend knowledge with **Firebase**.
+### AirTexno
+Commercial website project with React/TypeScript, lead-generation logic, attribution tracking, multilingual content and production deployment work.
 
----
+- Live: https://airtexno.com/
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/AirTexno
 
+### LeadFlow
+A larger lead-management / CRM-oriented project demonstrating application structure, business workflows and modern frontend development.
 
----
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/LeadFlow
 
-### 🚀 Featured Projects
-- 🌟 **Gold Valuation Website** - A platform offering detailed insights into precious metals for French users.  
-- 🌟 **FollowStats** - A social media analytics app to track growth and engagement.  
+### Auto-Werkstatt
+A practical website/application project for an automotive-service use case, built as part of my ongoing portfolio development.
 
----
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/Auto-Werkstatt
 
-<div align="center">
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="480" height="270" alt="Coding GIF"/>
-</div>
+### Handwerk
+A business-oriented web project for the trades / local-services market, reflecting the type of customer websites I build and analyze.
+
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/handwerk
+
+### HealthAI
+An experimental application project combining frontend development with AI-oriented product concepts.
+
+- Repository: https://github.com/Svitly4nyi-Vla2yslav/HealthAI
 
 ---
 
-### 📫 Let's Connect!
-- 💼 LinkedIn: [Vladyslav Svitlychnyi](https://www.linkedin.com/in/vladyslav-svitlychnyi/)
-- 📧 Email: [svetli4nuyvla2islav@gmail.com](mailto:svetli4nuyvla2islav@gmail.com) \\ [vladyslav.svitlychnyi@web.de](vladyslav.svitlychnyi@web.de)
-- 💻 GitHub: [https://github.com/Svitly4nyi-Vla2yslav](https://github.com/Svitly4nyi-Vla2yslav)
+## Continuous development
+
+My public repositories document several years of learning and practical development. The commit history shows the progression from structured course projects to independent, production-oriented work such as VS Web Studio and AirTexno.
+
+I keep older `goit-*` repositories public as evidence of that learning path, while the projects above represent my current work most accurately.
 
 ---
 
-<div align="center">
-  <img src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" width="300" alt="Thank You!"/>
-</div>
+## Languages
+
+- Ukrainian: native
+- German: B2 (telc Deutsch-Test für den Beruf B2 certificate available)
+- English: basic working knowledge
+
+---
+
+## Contact
+
+- Website: https://vs-web-studio.de/
+- LinkedIn: https://www.linkedin.com/in/vladyslav-svitlychnyi/
+- Email: svetli4nuyvla2islav@gmail.com
+- GitHub: https://github.com/Svitly4nyi-Vla2yslav
+
