@@ -1,93 +1,65 @@
-<div id="header" align="center">
+<picture>
+  <source media="(max-width: 650px)" srcset="./image/profile-mobile.svg">
+  <img src="./image/profile-wide.svg" width="100%" alt="Vladyslav Svitlychnyi · Frontend und Full-Stack · Hildesheim">
+</picture>
 
-<img src="./image/android-icon.svg" width="100"/>
+# Moin, ich bin Vladyslav.
 
-<h1>Hi, I'm Vladyslav Svitlychnyi</h1>
+Ich suche eine **Junior-Stelle im Frontend oder Full-Stack**. In Hildesheim entwickle ich Websites und Webanwendungen mit React und TypeScript. Mich interessiert besonders, was nach einem Klick passiert. Kommt eine Reparaturanfrage an? Weiß ein Gast, ob sein Tisch schon bestätigt ist? Solche Fragen bestimmen, wie ich Formulare, APIs und Rückmeldungen gestalte.
 
-<p>
-Junior Full-Stack Developer focused on React, TypeScript and practical business web applications.
-</p>
+[Portfolio](https://vs-web-studio.de/) · [LinkedIn](https://www.linkedin.com/in/vladyslav-svitlychnyi/) · [E-Mail](mailto:svetli4nuyvla2islav@gmail.com) · [English summary](#english-summary)
 
-<p>
-Based in Hildesheim, Germany · German B2 · Ukrainian native
-</p>
+## Drei Projekte zum Einsteigen
 
-</div>
+### AirTexno · Vom defekten Gerät zur Reparaturanfrage
 
----
+Besucher können ihren Geräteservice in vier Sprachen anfragen. Ich habe die React-Oberfläche mit einer Netlify Function verbunden, die Anfragen per E-Mail zustellt. Kampagnenparameter bleiben auf dem Weg vom ersten Seitenaufruf bis zur Anfrage erhalten.
 
-## About me
+**Im Code ansehen** · React Router, i18next, serverseitiger E-Mail-Versand  
+[Website öffnen](https://airtexno.com/) · [Repository](https://github.com/Svitly4nyi-Vla2yslav/AirTexno)
 
-- I build responsive websites and web applications with a strong focus on usability, performance and real business needs.
-- I completed professional Full-Stack development training and continue developing production-oriented projects.
-- I work mainly with React, TypeScript, JavaScript, Node.js, Firebase and modern frontend tooling.
-- I am currently preparing **VS Web Studio**, a pre-launch web-development business project planned to start on **01.01.2027**.
-- I am open to **Junior Frontend / Full-Stack Developer roles**, collaboration and suitable freelance projects.
+### LeadFlow · Wen muss ich heute zurückrufen?
 
-## Core stack
+Für die Vorbereitung meines Webstudios wollte ich Kontakte, Gesprächsnotizen und Wiedervorlagen an einem Ort sehen. Daraus entstand ein CRM mit React und Express. Ein Kontakt wechselt erst dann in den Status „Angebot“, wenn Betrag und Angebotsdetails hinterlegt sind. Die Historie zeigt, wie es dazu kam.
 
-**Frontend:** HTML5, CSS/SASS, JavaScript, TypeScript, React, React Router, Redux Toolkit, Styled Components, Material UI, Bootstrap, Vite  
-**Backend:** Node.js, Express, MongoDB/Mongoose, Firebase, REST APIs, JWT  
-**Tools:** Git/GitHub, Postman, Netlify, Firebase, basic Docker and Jest
+**Im Code ansehen** · REST-API, Statusvalidierung, automatisierte Tests mit GitHub Actions  
+[Repository](https://github.com/Svitly4nyi-Vla2yslav/LeadFlow)
 
----
+### Bavaria Lounge · Eine Tischanfrage bis ins Team begleiten
 
-## Featured projects
+Ein Gast schickt seinen Wunschtermin über die mehrsprachige Website. Eine Netlify Function leitet die Anfrage an das Team in Telegram weiter. Scheitert die Übertragung, bleiben die Eingaben erhalten. Die endgültige Reservierung bestätigt das Team persönlich.
 
-### VS Web Studio
-Production-oriented React/TypeScript business website and service platform with multilingual UX, SEO, lead generation, pricing, contact flows, Firebase integrations and ongoing deployment/UX improvements.
+**Im Code ansehen** · Formularzustände, Telegram Bot API, Tests ohne externe Nachrichten  
+[Repository](https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge)
 
-- Live: https://vs-web-studio.de/
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/VS-Studio
+[![Projektmotiv der Bavaria Lounge](https://raw.githubusercontent.com/Svitly4nyi-Vla2yslav/bavaria-lounge/main/assets/social-preview-v2.jpg)](https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge)
 
-### AirTexno
-Commercial website project with React/TypeScript, lead-generation logic, attribution tracking, multilingual content and production deployment work.
+## Gestaltung in der Praxis
 
-- Live: https://airtexno.com/
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/AirTexno
+**VS Web Studio** ist mein Webstudio in Vorbereitung, mit geplantem Start am 1. Januar 2027. Auf der Portfolio-Website kommen mehrsprachige Inhalte, Firebase und animierte React-Komponenten zusammen. [Website](https://vs-web-studio.de/) · [Code](https://github.com/Svitly4nyi-Vla2yslav/VS-Studio)
 
-### LeadFlow
-A larger lead-management / CRM-oriented project demonstrating application structure, business workflows and modern frontend development.
+**De Luxe Brow Studio** zeigt meine Arbeit an mobilen Oberflächen. Auf dem Smartphone lassen sich Vorher-Nachher-Illustrationen per Finger vergleichen und Leistungen direkt im Anfrageformular auswählen. [Demo](https://deluxe-brow-studio.netlify.app/) · [Code](https://github.com/Svitly4nyi-Vla2yslav/deluxe-brow-studio)
 
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/LeadFlow
+**IMT Balance** ist ein Website-Entwurf für eine Massagepraxis in Hildesheim. Hier arbeite ich mit ruhigen Übergängen, Typografie und einer mobilen Darstellung der Behandlungen. [Code](https://github.com/Svitly4nyi-Vla2yslav/imt-balance)
 
-### Auto-Werkstatt
-A practical website/application project for an automotive-service use case, built as part of my ongoing portfolio development.
+<details>
+<summary><strong>Werkzeugkasten und weitere Projekte</strong></summary>
 
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/Auto-Werkstatt
+- **Frontend** — HTML, CSS/Sass, JavaScript, TypeScript, React, React Router, Redux Toolkit, Vite, styled-components und Material UI.
+- **Backend und Daten** — Node.js, Express, REST-APIs, MongoDB/Mongoose und Firebase.
+- **Entwicklung und Deployment** — Git, GitHub, Postman und Netlify. Grundlagen in Jest und Docker.
+- **Weitere Arbeiten** — [Auto-Werkstatt](https://github.com/Svitly4nyi-Vla2yslav/Auto-Werkstatt), [Handwerk](https://github.com/Svitly4nyi-Vla2yslav/handwerk) und [HealthAI](https://github.com/Svitly4nyi-Vla2yslav/HealthAI). Meine älteren `goit-*`-Repos dokumentieren meinen Lernweg.
 
-### Handwerk
-A business-oriented web project for the trades / local-services market, reflecting the type of customer websites I build and analyze.
+</details>
 
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/handwerk
+## Mein Weg zur Webentwicklung
 
-### HealthAI
-An experimental application project combining frontend development with AI-oriented product concepts.
+Vor meiner Full-Stack-Weiterbildung habe ich auf Kreuzfahrtschiffen und im Handwerk gearbeitet und Rechtswissenschaften studiert. Aus dem Handwerk kenne ich die andere Seite einer Service-Website. Wer mitten in einem Auftrag steckt, braucht eine Anfrage, aus der sofort hervorgeht, was zu tun ist.
 
-- Repository: https://github.com/Svitly4nyi-Vla2yslav/HealthAI
+In einem Entwicklerteam möchte ich meine Erfahrung mit mobilen Oberflächen einbringen und durch Code-Reviews und gemeinsame Arbeit an APIs und Tests weiterlernen. Ich spreche Ukrainisch als Muttersprache, fließend Russisch und Deutsch auf B1/B2-Niveau. Technisches Englisch fällt mir beim Lesen leichter als im Gespräch.
 
----
+## English summary
 
-## Continuous development
+I’m a junior frontend and full-stack developer based in Hildesheim, Germany. I build responsive interfaces with React and TypeScript and connect them to services with Node.js. For a quick code review, start with [AirTexno’s multilingual service requests](https://github.com/Svitly4nyi-Vla2yslav/AirTexno) or [LeadFlow’s CRM workflows](https://github.com/Svitly4nyi-Vla2yslav/LeadFlow). I’m looking for a junior developer role where I can contribute to a product and learn alongside experienced engineers.
 
-My public repositories document several years of learning and practical development. The commit history shows the progression from structured course projects to independent, production-oriented work such as VS Web Studio and AirTexno.
-
-I keep older `goit-*` repositories public as evidence of that learning path, while the projects above represent my current work most accurately.
-
----
-
-## Languages
-
-- Ukrainian: native
-- German: B2 (telc Deutsch-Test für den Beruf B2 certificate available)
-- English: basic working knowledge
-
----
-
-## Contact
-
-- Website: https://vs-web-studio.de/
-- LinkedIn: https://www.linkedin.com/in/vladyslav-svitlychnyi/
-- Email: svetli4nuyvla2islav@gmail.com
-- GitHub: https://github.com/Svitly4nyi-Vla2yslav
-
+[Get in touch on LinkedIn](https://www.linkedin.com/in/vladyslav-svitlychnyi/) · [Email me](mailto:svetli4nuyvla2islav@gmail.com)
