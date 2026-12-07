@@ -1,44 +1,49 @@
-<picture>
-  <source media="(max-width: 650px)" srcset="./image/profile-mobile.svg">
-  <img src="./image/profile-wide.svg" width="100%" alt="Vladyslav Svitlychnyi · Frontend und Full-Stack · Hildesheim">
-</picture>
+<a href="https://vs-web-studio.de/"><picture>
+  <source media="(max-width: 700px)" srcset="./image/motion/hero-mobile.svg">
+  <img src="./image/motion/hero-wide.svg" width="100%" alt="Vladyslav Svitlychnyi, Junior Frontend und Full-Stack in Hildesheim. Auf dem Monitor wechseln drei meiner Projekte.">
+</picture></a>
 
-# Moin, ich bin Vladyslav.
+# Moin aus Hildesheim.
 
-Ich suche eine **Junior-Stelle im Frontend oder Full-Stack**. In Hildesheim entwickle ich Websites und Webanwendungen mit React und TypeScript. Mich interessiert besonders, was nach einem Klick passiert. Kommt eine Reparaturanfrage an? Weiß ein Gast, ob sein Tisch schon bestätigt ist? Solche Fragen bestimmen, wie ich Formulare, APIs und Rückmeldungen gestalte.
+Ich bin **Vladyslav Svitlychnyi** und suche eine **Junior-Stelle im Frontend oder Full-Stack**. Früher habe ich im Handwerk gearbeitet. Heute baue ich mit React und TypeScript die andere Seite eines Serviceauftrags: die Oberfläche für Kunden und die Abläufe für das Team dahinter.
 
-[Portfolio](https://vs-web-studio.de/) · [LinkedIn](https://www.linkedin.com/in/vladyslav-svitlychnyi/) · [E-Mail](mailto:svetli4nuyvla2islav@gmail.com) · [English summary](#english-summary)
+[Portfolio öffnen](https://vs-web-studio.de/) · [LinkedIn](https://www.linkedin.com/in/vladyslav-svitlychnyi/) · [E-Mail](mailto:svetli4nuyvla2islav@gmail.com) · [English summary](#english-summary)
 
-## Drei Projekte zum Einsteigen
+## Projektkino
 
-### AirTexno · Vom defekten Gerät zur Reparaturanfrage
+Vier animierte Einblicke in meine Arbeit. Ein Klick auf eine Illustration öffnet das Projekt.
 
-Besucher können ihren Geräteservice in vier Sprachen anfragen. Ich habe die React-Oberfläche mit einer Netlify Function verbunden, die Anfragen per E-Mail zustellt. Kampagnenparameter bleiben auf dem Weg vom ersten Seitenaufruf bis zur Anfrage erhalten.
+<a href="https://airtexno.com/"><picture>
+  <source media="(max-width: 700px)" srcset="./image/motion/air-mobile.svg">
+  <img src="./image/motion/air-wide.svg" width="100%" alt="AirTexno: Die Trommel dreht sich und die Serviceanfrage wird versendet.">
+</picture></a>
 
-**Im Code ansehen** · React Router, i18next, serverseitiger E-Mail-Versand  
-[Website öffnen](https://airtexno.com/) · [Repository](https://github.com/Svitly4nyi-Vla2yslav/AirTexno)
+**AirTexno.** Ein defektes Gerät in der eigenen Sprache beschreiben und direkt den Reparaturservice erreichen. Die Website unterstützt vier Sprachen. Eine Netlify Function versendet die Anfrage per E-Mail und übernimmt die Kampagnenparameter. [Website](https://airtexno.com/) · [Quellcode](https://github.com/Svitly4nyi-Vla2yslav/AirTexno)
 
-### LeadFlow · Wen muss ich heute zurückrufen?
+<a href="https://github.com/Svitly4nyi-Vla2yslav/LeadFlow"><picture>
+  <source media="(max-width: 700px)" srcset="./image/motion/lead-mobile.svg">
+  <img src="./image/motion/lead-wide.svg" width="100%" alt="LeadFlow: Ein Kontakt wandert in die Angebotsspalte.">
+</picture></a>
 
-Für die Vorbereitung meines Webstudios wollte ich Kontakte, Gesprächsnotizen und Wiedervorlagen an einem Ort sehen. Daraus entstand ein CRM mit React und Express. Ein Kontakt wechselt erst dann in den Status „Angebot“, wenn Betrag und Angebotsdetails hinterlegt sind. Die Historie zeigt, wie es dazu kam.
+**LeadFlow.** Für mein geplantes Webstudio wollte ich wissen, wen ich heute zurückrufen muss und was wir zuletzt besprochen haben. Das CRM bündelt Gesprächsnotizen und Wiedervorlagen. Ein Kontakt wechselt erst ins Angebot, wenn Betrag und Details hinterlegt sind. [CRM und Tests ansehen](https://github.com/Svitly4nyi-Vla2yslav/LeadFlow)
 
-**Im Code ansehen** · REST-API, Statusvalidierung, automatisierte Tests mit GitHub Actions  
-[Repository](https://github.com/Svitly4nyi-Vla2yslav/LeadFlow)
+<a href="https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge"><picture>
+  <source media="(max-width: 700px)" srcset="./image/motion/bavaria-mobile.svg">
+  <img src="./image/motion/bavaria-wide.svg" width="100%" alt="Bavaria Lounge: Eine Tischanfrage wandert vom Smartphone in den Team-Chat.">
+</picture></a>
 
-### Bavaria Lounge · Eine Tischanfrage bis ins Team begleiten
+**Bavaria Lounge.** Eine Tischanfrage landet über eine Netlify Function im Telegram-Chat des Teams. Schlägt die Übertragung fehl, bleiben die Eingaben im Formular erhalten. Die Reservierung bestätigt das Team persönlich. [Reservierungslogik ansehen](https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge)
 
-Ein Gast schickt seinen Wunschtermin über die mehrsprachige Website. Eine Netlify Function leitet die Anfrage an das Team in Telegram weiter. Scheitert die Übertragung, bleiben die Eingaben erhalten. Die endgültige Reservierung bestätigt das Team persönlich.
+<a href="https://deluxe-brow-studio.netlify.app/"><picture>
+  <source media="(max-width: 700px)" srcset="./image/motion/brow-mobile.svg">
+  <img src="./image/motion/brow-wide.svg" width="100%" alt="De Luxe Brow Studio: Eine bewegte Trennlinie zeigt zwei KI-Illustrationen im Vergleich.">
+</picture></a>
 
-**Im Code ansehen** · Formularzustände, Telegram Bot API, Tests ohne externe Nachrichten  
-[Repository](https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge)
+**De Luxe Brow Studio.** Auf der Website lässt sich die Trennlinie mit dem Finger verschieben. Die Vergleichsbilder sind KI-Illustrationen. Zum mobilen Ablauf gehören außerdem Leistungsauswahl, Preisübersicht und Terminanfrage. [Slider selbst ausprobieren](https://deluxe-brow-studio.netlify.app/) · [React-Komponenten](https://github.com/Svitly4nyi-Vla2yslav/deluxe-brow-studio)
 
-[![Projektmotiv der Bavaria Lounge](https://raw.githubusercontent.com/Svitly4nyi-Vla2yslav/bavaria-lounge/main/assets/social-preview-v2.jpg)](https://github.com/Svitly4nyi-Vla2yslav/bavaria-lounge)
-
-## Gestaltung in der Praxis
+## Aus meinem Studio
 
 **VS Web Studio** ist mein Webstudio in Vorbereitung, mit geplantem Start am 1. Januar 2027. Auf der Portfolio-Website kommen mehrsprachige Inhalte, Firebase und animierte React-Komponenten zusammen. [Website](https://vs-web-studio.de/) · [Code](https://github.com/Svitly4nyi-Vla2yslav/VS-Studio)
-
-**De Luxe Brow Studio** zeigt meine Arbeit an mobilen Oberflächen. Auf dem Smartphone lassen sich Vorher-Nachher-Illustrationen per Finger vergleichen und Leistungen direkt im Anfrageformular auswählen. [Demo](https://deluxe-brow-studio.netlify.app/) · [Code](https://github.com/Svitly4nyi-Vla2yslav/deluxe-brow-studio)
 
 **IMT Balance** ist ein Website-Entwurf für eine Massagepraxis in Hildesheim. Hier arbeite ich mit ruhigen Übergängen, Typografie und einer mobilen Darstellung der Behandlungen. [Code](https://github.com/Svitly4nyi-Vla2yslav/imt-balance)
 
